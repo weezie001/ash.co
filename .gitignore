@@ -1,0 +1,22 @@
+# dependencies / build
+node_modules/
+.next/
+out/
+
+# secrets & runtime data
+.env.local
+data/db.json
+
+# logs
+*.log
+npm-debug.log*
+
+# raw phone/telegram source exports — optimized WebP copies live in public/catalog,
+# brand assets in public/brand, and the hero clip in public/media (all committed).
+/*.jpg
+/*.mp4
+/image*.png
+
+# os
+.DS_Store
+Thumbs.db

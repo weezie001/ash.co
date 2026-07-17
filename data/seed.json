@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "whatsapp": "2348156008620",
+    "instagram": "ash.conigeria",
+    "address": "SHOP A30, POWA Plaza, Apo Resettlement, Abuja 90043",
+    "hours": "Mon-Sat, 9am - 7pm"
+  },
+  "products": [
+    { "id": "p01", "name": "Adidas Samba OG Navy", "cat": "footwear", "price": 42000, "imgs": ["a1", "a2", "a3", "a4", "a5", "x1"], "featured": true, "stock": "in", "tag": "GRAIL", "blurb": "The terrace classic in navy suede with gum sole. Sizes 40-45." },
+    { "id": "p02", "name": "Suede Buckle Clogs", "cat": "footwear", "price": 25000, "imgs": ["a6", "a7", "x2", "a8"], "featured": false, "stock": "in", "tag": "", "blurb": "Beige suede, silver buckle, closed toe. Made for Abuja heat." },
+    { "id": "p03", "name": "FC Barcelona Retro Home Jersey", "cat": "jerseys", "price": 18000, "imgs": ["a21", "a16", "a14", "a18", "a22", "a19", "x5"], "featured": true, "stock": "in", "tag": "RETRO KIT", "blurb": "Blaugrana stripes, vintage crest, heavyweight knit. XS-XXL." },
+    { "id": "p04", "name": "Barcelona Full Kit Set", "cat": "jerseys", "price": 24000, "imgs": ["a20", "a17", "a15"], "featured": false, "stock": "in", "tag": "SET", "blurb": "Jersey + shorts, the complete retro matchday fit." },
+    { "id": "p05", "name": "Vintage Hooped Stripe Jersey", "cat": "jerseys", "price": 18000, "imgs": ["b1", "b2", "b3", "b4"], "featured": false, "stock": "in", "tag": "RETRO KIT", "blurb": "Black-and-white hoops, old-money energy. XS-XXL." },
+    { "id": "p06", "name": "Super Eagles Home Jersey", "cat": "jerseys", "price": 22000, "imgs": ["d7", "d3"], "featured": true, "stock": "in", "tag": "NAIJA", "blurb": "The green-white-green. Player-grade mesh, crest detail." },
+    { "id": "p07", "name": "Super Eagles Away Jersey", "cat": "jerseys", "price": 22000, "imgs": ["d8", "d2"], "featured": false, "stock": "in", "tag": "NAIJA", "blurb": "Away-day white with the eagle up top. Clean." },
+    { "id": "p08", "name": "Super Eagles Track Jacket", "cat": "jerseys", "price": 28000, "imgs": ["d5"], "featured": false, "stock": "low", "tag": "NAIJA", "blurb": "Retro zip-up in federation green. Limited run." },
+    { "id": "p09", "name": "Super Eagles Full Kit", "cat": "jerseys", "price": 35000, "imgs": ["d1", "d4", "d6", "d9"], "featured": false, "stock": "in", "tag": "SET", "blurb": "Jersey, shorts and socks - the whole ninety minutes." },
+    { "id": "p10", "name": "Tokyo Sakura Concept Jersey", "cat": "jerseys", "price": 20000, "imgs": ["c75", "c76", "c85"], "featured": false, "stock": "in", "tag": "CONCEPT", "blurb": "Cherry-blossom Japan concept kit. Loud in the best way." },
+    { "id": "p11", "name": "Samurai Blackout Jersey", "cat": "jerseys", "price": 20000, "imgs": ["c81", "c82"], "featured": false, "stock": "in", "tag": "CONCEPT", "blurb": "Black-on-black samurai print. Night match energy." },
+    { "id": "p12", "name": "Tokyo Wave Concept Jersey", "cat": "jerseys", "price": 20000, "imgs": ["c86", "c84"], "featured": true, "stock": "in", "tag": "CONCEPT", "blurb": "Indigo wave print, city-blue colourway." },
+    { "id": "p13", "name": "Dragon Flame Concept Jersey", "cat": "jerseys", "price": 20000, "imgs": ["c87", "c79"], "featured": false, "stock": "in", "tag": "CONCEPT", "blurb": "Fire-red all-over print. Not for shy people." },
+    { "id": "p14", "name": "Anime Graphic Concept Jersey", "cat": "jerseys", "price": 20000, "imgs": ["c77", "c78", "c80", "c83"], "featured": false, "stock": "in", "tag": "CONCEPT", "blurb": "Manga-grade graphics on a match-ready cut." },
+    { "id": "p15", "name": "Pinstripe Baseball Jersey White", "cat": "jerseys", "price": 16000, "imgs": ["c91", "c88"], "featured": false, "stock": "in", "tag": "", "blurb": "NY-style pinstripes, button front, number nine." },
+    { "id": "p16", "name": "Pinstripe Baseball Jersey Black", "cat": "jerseys", "price": 16000, "imgs": ["c90", "c92"], "featured": false, "stock": "in", "tag": "", "blurb": "Blackout pinstripes with red stitch numbering." },
+    { "id": "p17", "name": "Cream No.9 Retro Jersey", "cat": "jerseys", "price": 17000, "imgs": ["c89"], "featured": false, "stock": "in", "tag": "", "blurb": "Cream base, red trim, big nine. Rare colourway." },
+    { "id": "p18", "name": "Two-Tone Chunky Loafers", "cat": "footwear", "price": 30000, "imgs": ["b25", "b26", "b27", "b28"], "featured": true, "stock": "in", "tag": "CLEAN", "blurb": "Patent black-and-white platform loafers. Old school." },
+    { "id": "p19", "name": "Gold Cross Pearl Stack", "cat": "accessories", "price": 12000, "imgs": ["c57", "c52", "c50", "c53"], "featured": false, "stock": "in", "tag": "", "blurb": "Layered pearl and gold cross set. Three chains." },
+    { "id": "p20", "name": "Pearl Cross Chain", "cat": "accessories", "price": 12000, "imgs": ["c56", "c55", "c54", "c51"], "featured": false, "stock": "in", "tag": "", "blurb": "Ornate cross on a pearl string. Unisex." },
+    { "id": "p21", "name": "Anti-Blue Everyday Frames", "cat": "accessories", "price": 10000, "imgs": ["c59", "c58", "c60", "c62", "c74"], "featured": false, "stock": "in", "tag": "", "blurb": "Anti-blue-ray lenses in a square acetate frame." },
+    { "id": "p22", "name": "Black-Gold Signature Frames", "cat": "accessories", "price": 10000, "imgs": ["c63", "c66", "c65", "c64", "c61", "c71", "c72", "c73"], "featured": false, "stock": "in", "tag": "", "blurb": "Matte black frames with gold hinge detail. 4 colourways." },
+    { "id": "p23", "name": "Tokyo Graphic Cap", "cat": "caps", "price": 9500, "imgs": ["x4"], "featured": false, "stock": "in", "tag": "", "blurb": "Black six-panel with red Japanese script." },
+    { "id": "p24", "name": "Summer Tank & Shorts Set", "cat": "sets", "price": 15000, "imgs": ["c40", "c35", "c41", "c39"], "featured": true, "stock": "in", "tag": "SET", "blurb": "White ribbed tank + denim shorts. Whole fit, one price." },
+    { "id": "p25", "name": "ASH Essentials Bundle", "cat": "sets", "price": 20000, "imgs": ["b31", "b32", "c48"], "featured": false, "stock": "in", "tag": "BUNDLE", "blurb": "Curated tee, cap and accessory bundle by the store." }
+  ],
+  "orders": []
+}
